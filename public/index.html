@@ -1,1 +1,58 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Host Checker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Host Checker 🔎</h1>
+
+    <section class="card">
+      <h2>Resolve Host → IP</h2>
+      <div class="row"><input id="hostInput" placeholder="example.com or www.example.com" /><button id="btnResolve">Resolve</button></div>
+      <pre id="outResolve" class="output"></pre>
+    </section>
+
+    <section class="card">
+      <h2>Reverse IP Lookup</h2>
+      <div class="row"><input id="ipInput" placeholder="1.2.3.4" /><button id="btnReverse">Reverse Lookup</button></div>
+      <pre id="outReverse" class="output"></pre>
+    </section>
+
+    <section class="card">
+      <h2>Find Subdomains (quick)</h2>
+      <div class="row"><input id="subDomainInput" placeholder="example.com" /><button id="btnSubdomains">Find</button></div>
+      <pre id="outSubdomains" class="output"></pre>
+    </section>
+
+    <section class="card">
+      <h2>Hosts on same IP</h2>
+      <div class="row"><input id="hostsIpInput" placeholder="1.2.3.4" /><button id="btnHostsOnIp">Find Hosts</button></div>
+      <pre id="outHostsOnIp" class="output"></pre>
+    </section>
+
+    <section class="card">
+      <h2>Full scan (resolve + subdomains + reverse)</h2>
+      <div class="row"><input id="scanInput" placeholder="example.com" /><button id="btnFullScan">Full Scan</button></div>
+      <pre id="outFullScan" class="output"></pre>
+    </section>
+
+    <section class="card">
+      <h2>Send Scan to Telegram</h2>
+      <div class="row"><input id="tgScanInput" placeholder="example.com" /><button id="btnSendScan">Send Scan to Telegram</button></div>
+      <pre id="outSendScan" class="output"></pre>
+      <p class="muted">Requires server env vars BOT_TOKEN and CHAT_ID.</p>
+    </section>
+
+    <footer>
+      <small>Tip: Use targets you own / have permission to test.</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
